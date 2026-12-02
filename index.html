@@ -13,8 +13,12 @@
 <li><strong>Show on TV:</strong> while you keep this screen open and the app is in the foreground, the phone serves a small web page on your home Wi-Fi. A browser on the same network that enters the pairing code (or scans the QR code) receives the translated lines over the local network. Nothing is sent to the internet.</li>
 <li><strong>Personal Voice:</strong> if you allow it, iOS lets the app read translations in your Personal Voice. The voice is used on the device only.</li>
 <li>We do not collect personal data, use analytics or advertising SDKs, or require an account. The app does not send your text to our servers.</li>
-<li><strong>Experimental NVIDIA voice (test builds only, off by default):</strong> if you turn it on and enter your own NVIDIA API key, the translated text of each line is sent to NVIDIA to generate speech (NVIDIA may use it to improve its services under its terms). Camera images are never sent. Your key is stored only in this iPhone's Keychain.</li>
-<li>Other optional cloud features (for example higher-quality AI translation) will only be used after you explicitly agree, and this policy will be updated before they are offered.</li>
+<li><strong>Experimental features (TestFlight test builds only, each off by default).</strong> They work only after you turn one on, enter <em>your own</em> API key for that service and agree to its consent screen. Your keys are stored only in this iPhone's Keychain. Camera images are never sent. These services process the data under their own terms, and some (for example free tiers) may use it to improve their services.
+<ul>
+<li><strong>AI translation</strong> (NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation or Microsoft Translator — the one you choose): the recognized line is sent for translation, together with the game name you entered, your glossary terms, the previous 3 lines and the speaker's name, so the translation fits the context.</li>
+<li><strong>Cloud voices and dubbing</strong> (NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs or Google Gemini — the one you choose): the translated text of each line, with a short delivery style (for example "angry, whispering"), is sent to generate speech.</li>
+<li><strong>My voice</strong> (Google Gemini, paid project only): only when you make it, the app records two short clips of <em>your own</em> voice — 10–30 seconds of natural speech and a spoken consent sentence — and sends them to Google with your key to create a synthetic copy of your voice. Google keeps that voice in your own Google project until one year after its last use; you can delete it in the app at any time. The clips are deleted from the phone right after sending. Only your own voice may be used.</li>
+</ul></li>
 </ul>
 <p>Contact / support: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
 <h2>Türkçe</h2>
@@ -27,8 +31,12 @@
 <li><strong>TV'de Göster:</strong> bu ekran açık ve uygulama önde olduğu sürece telefon, ev Wi-Fi'ında küçük bir web sayfası sunar. Aynı ağda eşleştirme kodunu giren (ya da QR'ı okutan) tarayıcı, çevrilen satırları yerel ağ üzerinden alır. İnternete hiçbir şey gönderilmez.</li>
 <li><strong>Personal Voice:</strong> izin verirsen iOS, çevirileri kendi Personal Voice sesinle okutur. Ses yalnızca cihazda kullanılır.</li>
 <li>Kişisel veri toplamıyoruz; analitik veya reklam SDK'sı yok, hesap gerekmez. Metinlerin sunucularımıza gönderilmez.</li>
-<li><strong>Deneysel NVIDIA sesi (yalnız test sürümlerinde, varsayılan kapalı):</strong> açar ve kendi NVIDIA API anahtarını girersen, her satırın çevrilmiş metni ses üretmek için NVIDIA'ya gönderilir (NVIDIA kendi şartları gereği bunu hizmetlerini geliştirmek için kullanabilir). Kamera görüntüsü asla gönderilmez. Anahtarın yalnızca bu iPhone'un anahtar zincirinde saklanır.</li>
-<li>Diğer isteğe bağlı bulut özellikleri (örneğin daha kaliteli AI çeviri) yalnızca açık onayınla kullanılır; bu politika önceden güncellenir.</li>
+<li><strong>Deneysel özellikler (yalnız TestFlight test sürümlerinde, her biri varsayılan kapalı).</strong> Yalnızca sen açıp o servis için <em>kendi</em> API anahtarını girer ve onay ekranını kabul edersen çalışır. Anahtarların yalnızca bu iPhone'un anahtar zincirinde saklanır. Kamera görüntüsü asla gönderilmez. Bu servisler veriyi kendi şartlarına göre işler; bazıları (örneğin ücretsiz katmanlar) hizmetlerini geliştirmek için kullanabilir.
+<ul>
+<li><strong>AI çeviri</strong> (seçtiğin servis: NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation veya Microsoft Translator): okunan satır, çeviri bağlama uysun diye girdiğin oyun adı, sözlük terimlerin, önceki 3 satır ve konuşanın adıyla birlikte çeviriye gönderilir.</li>
+<li><strong>Bulut sesleri ve dublaj</strong> (seçtiğin servis: NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs veya Google Gemini): her satırın çevrilmiş metni, kısa bir okuma tarzıyla (örneğin "kızgın, fısıltı") ses üretmek için gönderilir.</li>
+<li><strong>Benim sesim</strong> (Google Gemini, yalnız ücretli proje): yalnızca sen oluşturduğunda uygulama <em>kendi</em> sesinden iki kısa kayıt alır — 10–30 saniyelik doğal konuşma ve sesli onay cümlesi — ve sesinin sentetik bir kopyasını oluşturmak için anahtarınla Google'a gönderir. Google bu sesi kendi Google projende son kullanımından bir yıl sonrasına kadar saklar; uygulamadan istediğin an silebilirsin. Kayıtlar gönderildikten hemen sonra telefondan silinir. Yalnızca kendi sesin kullanılabilir.</li>
+</ul></li>
 </ul>
 <p>İletişim / destek: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
 </body></html>
