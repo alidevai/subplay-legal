@@ -1,44 +1,212 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SubPlay Live — Privacy Policy</title>
-<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#e8e6f5;background:#0b0b14}h1,h2{color:#9d7bff}a{color:#9d7bff}</style></head><body>
-<h1>SubPlay Live — Privacy Policy</h1>
-<p><em>Last updated: 3 December 2026</em></p>
-<h2>English</h2>
-<p>SubPlay Live reads on-screen text (for example game or video subtitles) with your iPhone camera, translates it and reads it aloud.</p>
+<meta name="description" content="How SubPlay Live handles your data: camera images, translation and speech stay on your iPhone.">
+<style>
+:root{--bg:#0b0b14;--card:#14141f;--line:#262636;--text:#e8e6f5;--muted:#a3a0b8;--accent:#9d7bff}
+@media (prefers-color-scheme:light){:root{--bg:#f7f6fb;--card:#fff;--line:#e4e2ee;--text:#1b1a24;--muted:#5d5a70;--accent:#6b46e5}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--bg)}
+main{max-width:780px;margin:0 auto;padding:40px 20px 64px}
+header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:24px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.25rem;margin:36px 0 10px;scroll-margin-top:16px}
+h3{font-size:1.05rem;margin:22px 0 6px}
+a{color:var(--accent)}
+.meta{color:var(--muted);font-size:.95rem;margin:0}
+.lang{float:right;font-size:.95rem}
+.summary{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:20px 0}
+.summary ul{margin:6px 0 0;padding-left:20px}
+nav ol{columns:2;column-gap:28px;padding-left:20px;margin:8px 0 0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:10px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+.lang-section+.lang-section{border-top:1px solid var(--line);margin-top:56px;padding-top:24px}
+footer{color:var(--muted);font-size:.9rem;margin-top:48px}
+@media (max-width:560px){nav ol{columns:1}h1{font-size:1.6rem}.lang{float:none;display:block;margin-bottom:8px}}
+</style>
+</head>
+<body>
+<main>
+
+<section class="lang-section" id="en" lang="en">
+<header>
+<a class="lang" href="#tr">Türkçe ↓</a>
+<h1>Privacy Policy</h1>
+<p class="meta">SubPlay Live for iPhone · Effective date: 3 December 2026</p>
+</header>
+
+<div class="summary">
+<strong>In short</strong>
 <ul>
-<li><strong>Camera images stay on your device.</strong> Frames are processed in memory on your iPhone with Apple's on-device text recognition and are never stored, recorded or uploaded.</li>
-<li><strong>Screen broadcast (optional):</strong> if you start a screen broadcast to SubPlay Live (for example to read subtitles from a game streaming app on this iPhone), the broadcast frames are read in memory on your iPhone with the same on-device text recognition. Only the recognized text is passed to the app. Frames are never stored, recorded or uploaded, and you can stop the broadcast at any time from the red status indicator or Control Center.</li>
-<li><strong>Translation runs on-device</strong> using Apple's Translation framework. Language packs are downloaded by iOS from Apple.</li>
-<li><strong>Speech</strong> uses the voices built into iOS.</li>
-<li>Recognized and translated lines are kept in the app's session history on your device and cleared when the app is closed. Lines you star and your glossary terms are saved on this device until you delete them; they are never sent to us (they are included in your device backup like other app data).</li>
-<li><strong>Show on TV:</strong> while you keep this screen open and the app is in the foreground, the phone serves a small web page on your home Wi-Fi. A browser on the same network that enters the pairing code (or scans the QR code) receives the translated lines over the local network. Nothing is sent to the internet.</li>
-<li><strong>Personal Voice:</strong> if you allow it, iOS lets the app read translations in your Personal Voice. The voice is used on the device only.</li>
-<li>We do not collect personal data, use analytics or advertising SDKs, or require an account. The app does not send your text to our servers.</li>
-<li><strong>Experimental features (TestFlight test builds only, each off by default).</strong> They work only after you turn one on, enter <em>your own</em> API key for that service and agree to its consent screen. Your keys are stored only in this iPhone's Keychain. Camera images are never sent. These services process the data under their own terms, and some (for example free tiers) may use it to improve their services.
-<ul>
-<li><strong>AI translation</strong> (NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation or Microsoft Translator — the one you choose): the recognized line is sent for translation, together with the game name you entered, your glossary terms, the previous 3 lines and the speaker's name, so the translation fits the context. With dubbing on (NVIDIA, Gemini or Groq), each new character's name and the game name are also sent once to guess the character's gender and age.</li>
-<li><strong>Cloud voices and dubbing</strong> (NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs or Google Gemini — the one you choose): the translated text of each line, with a short delivery style (for example "angry, whispering"), is sent to generate speech.</li>
-<li><strong>My voice</strong> (Google Gemini, paid project only): only when you make it, the app records two short clips of <em>your own</em> voice — 10–30 seconds of natural speech and a spoken consent sentence — and sends them to Google with your key to create a synthetic copy of your voice. Google keeps that voice in your own Google project until one year after its last use; you can delete it in the app at any time. The clips are deleted from the phone right after sending. Only your own voice may be used.</li>
-</ul></li>
+<li>Camera and screen images are processed on your iPhone and never leave it.</li>
+<li>Translation and speech run on your device by default.</li>
+<li>No account, no analytics, no advertising, no tracking. We do not receive your text.</li>
+<li>Optional experimental features send text to a service you choose, using your own key, only after you agree.</li>
 </ul>
-<p>Contact / support: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
-<h2>Türkçe</h2>
-<p>SubPlay Live, iPhone kameranla ekrandaki yazıları (örneğin oyun veya video altyazıları) okur, çevirir ve sesli okur.</p>
+</div>
+
+<nav aria-label="Contents"><strong>Contents</strong>
+<ol>
+<li><a href="#en-who">Who we are</a></li>
+<li><a href="#en-device">Data processed on your device</a></li>
+<li><a href="#en-stored">Data stored on your device</a></li>
+<li><a href="#en-network">Local network (Show on TV)</a></li>
+<li><a href="#en-experimental">Optional experimental features</a></li>
+<li><a href="#en-notcollect">What we do not collect</a></li>
+<li><a href="#en-rights">Your choices and rights</a></li>
+<li><a href="#en-children">Children</a></li>
+<li><a href="#en-changes">Changes to this policy</a></li>
+<li><a href="#en-contact">Contact</a></li>
+</ol>
+</nav>
+
+<h2 id="en-who">1. Who we are</h2>
+<p>SubPlay Live is an iPhone app that reads on-screen text (for example game or video subtitles), translates it and reads it aloud. This policy explains what data the app handles, where it goes and the choices you have. Questions can be sent to the contact address in section 10.</p>
+
+<h2 id="en-device">2. Data processed on your device</h2>
 <ul>
-<li><strong>Kamera görüntüsü cihazından çıkmaz.</strong> Kareler iPhone'unda, Apple'ın cihaz içi metin tanıma özelliğiyle bellekte işlenir; kaydedilmez, saklanmaz, yüklenmez.</li>
-<li><strong>Ekran yayını (isteğe bağlı):</strong> SubPlay Live'a ekran yayını başlatırsan (örneğin bu iPhone'daki bir oyun akışı uygulamasındaki altyazıları okumak için), yayın kareleri iPhone'unda aynı cihaz içi metin tanımayla bellekte okunur. Uygulamaya yalnızca tanınan metin aktarılır. Kareler kaydedilmez, saklanmaz, yüklenmez; yayını istediğin an kırmızı durum göstergesinden ya da Denetim Merkezi'nden durdurabilirsin.</li>
-<li><strong>Çeviri cihazında yapılır</strong> (Apple Translation). Dil paketlerini iOS, Apple'dan indirir.</li>
-<li><strong>Seslendirme</strong> iOS'un kendi sesleriyle yapılır.</li>
-<li>Okunan ve çevrilen satırlar cihazındaki oturum geçmişinde tutulur, uygulama kapanınca silinir. Yıldızladığın satırlar ve sözlük terimlerin sen silene kadar bu cihazda saklanır; bize asla gönderilmez (diğer uygulama verileri gibi cihaz yedeğine dahildir).</li>
-<li><strong>TV'de Göster:</strong> bu ekran açık ve uygulama önde olduğu sürece telefon, ev Wi-Fi'ında küçük bir web sayfası sunar. Aynı ağda eşleştirme kodunu giren (ya da QR'ı okutan) tarayıcı, çevrilen satırları yerel ağ üzerinden alır. İnternete hiçbir şey gönderilmez.</li>
-<li><strong>Personal Voice:</strong> izin verirsen iOS, çevirileri kendi Personal Voice sesinle okutur. Ses yalnızca cihazda kullanılır.</li>
-<li>Kişisel veri toplamıyoruz; analitik veya reklam SDK'sı yok, hesap gerekmez. Metinlerin sunucularımıza gönderilmez.</li>
-<li><strong>Deneysel özellikler (yalnız TestFlight test sürümlerinde, her biri varsayılan kapalı).</strong> Yalnızca sen açıp o servis için <em>kendi</em> API anahtarını girer ve onay ekranını kabul edersen çalışır. Anahtarların yalnızca bu iPhone'un anahtar zincirinde saklanır. Kamera görüntüsü asla gönderilmez. Bu servisler veriyi kendi şartlarına göre işler; bazıları (örneğin ücretsiz katmanlar) hizmetlerini geliştirmek için kullanabilir.
-<ul>
-<li><strong>AI çeviri</strong> (seçtiğin servis: NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation veya Microsoft Translator): okunan satır, çeviri bağlama uysun diye girdiğin oyun adı, sözlük terimlerin, önceki 3 satır ve konuşanın adıyla birlikte çeviriye gönderilir. Dublaj açıksa (NVIDIA, Gemini veya Groq), her yeni karakterin adı ve oyun adı, karakterin cinsiyet ve yaşını tahmin etmek için bir kez daha gönderilir.</li>
-<li><strong>Bulut sesleri ve dublaj</strong> (seçtiğin servis: NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs veya Google Gemini): her satırın çevrilmiş metni, kısa bir okuma tarzıyla (örneğin "kızgın, fısıltı") ses üretmek için gönderilir.</li>
-<li><strong>Benim sesim</strong> (Google Gemini, yalnız ücretli proje): yalnızca sen oluşturduğunda uygulama <em>kendi</em> sesinden iki kısa kayıt alır — 10–30 saniyelik doğal konuşma ve sesli onay cümlesi — ve sesinin sentetik bir kopyasını oluşturmak için anahtarınla Google'a gönderir. Google bu sesi kendi Google projende son kullanımından bir yıl sonrasına kadar saklar; uygulamadan istediğin an silebilirsin. Kayıtlar gönderildikten hemen sonra telefondan silinir. Yalnızca kendi sesin kullanılabilir.</li>
-</ul></li>
+<li><strong>Camera.</strong> Frames are processed in memory on your iPhone with Apple's on-device text recognition. They are never stored, recorded or uploaded.</li>
+<li><strong>Screen broadcast (optional).</strong> If you start a screen broadcast to SubPlay Live (for example to read subtitles from a game streaming app on this iPhone), the frames are read in memory with the same on-device text recognition. Only the recognized text reaches the app. Frames are never stored, recorded or uploaded. You can stop the broadcast at any time from the red status indicator or Control Center.</li>
+<li><strong>Translation.</strong> By default translation runs on your device with Apple's Translation framework. iOS downloads the language packs from Apple.</li>
+<li><strong>Speech.</strong> By default lines are read with the voices built into iOS.</li>
+<li><strong>Personal Voice.</strong> If you allow it, iOS lets the app read translations in your Personal Voice. The voice is used on the device only.</li>
 </ul>
-<p>İletişim / destek: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
-</body></html>
+
+<h2 id="en-stored">3. Data stored on your device</h2>
+<ul>
+<li>Recognized and translated lines are kept in the session history on your device and cleared when the app is closed.</li>
+<li>Lines you star, your glossary terms, game names and character settings stay on this device until you delete them. They are included in your device backup like other app data and are never sent to us.</li>
+<li>API keys you enter for experimental features are stored only in this iPhone's Keychain.</li>
+</ul>
+
+<h2 id="en-network">4. Local network (Show on TV)</h2>
+<p>While the Show on TV screen is open and the app is in the foreground, the phone serves a small web page on your home Wi-Fi. A browser on the same network that enters the pairing code (or scans the QR code) receives the translated lines over the local network. Nothing is sent to the internet.</p>
+
+<h2 id="en-experimental">5. Optional experimental features</h2>
+<p>These features are available only in TestFlight test builds and are off by default. Each works only after you turn it on, enter <em>your own</em> API key for that service and accept its consent screen. Camera images are never sent. The service you choose processes the data under its own terms; some (for example free tiers) may use it to improve their services.</p>
+<table>
+<thead><tr><th>Feature</th><th>What is sent</th><th>Recipient (your choice)</th></tr></thead>
+<tbody>
+<tr><td>AI translation</td><td>The recognized line, with the game name you entered, your glossary terms, the previous 3 lines and the speaker's name, so the translation fits the context. With dubbing on, each new character's name and the game name are also sent once to estimate the character's gender and age.</td><td>NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation or Microsoft Translator</td></tr>
+<tr><td>Cloud voices and dubbing</td><td>The translated text of each line, with a short delivery style (for example "angry, whispering").</td><td>NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs or Google Gemini</td></tr>
+<tr><td>My voice</td><td>Only when you create it: two short recordings of <em>your own</em> voice (10–30 seconds of natural speech and a spoken consent sentence), sent with your key to create a synthetic copy of your voice. The recordings are deleted from the phone right after sending. Google keeps the voice in your own Google project until one year after its last use; you can delete it in the app at any time. Only your own voice may be used.</td><td>Google Gemini (paid project)</td></tr>
+</tbody>
+</table>
+<p>Privacy policies of these services: <a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/">NVIDIA</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://groq.com/privacy-policy/">Groq</a> · <a href="https://www.deepl.com/privacy">DeepL</a> · <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a> · <a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a></p>
+
+<h2 id="en-notcollect">6. What we do not collect</h2>
+<p>We do not collect personal data, require an account, use analytics or advertising SDKs, or track you across apps and websites. The app does not send your text to our servers.</p>
+
+<h2 id="en-rights">7. Your choices and rights</h2>
+<ul>
+<li>Camera, Personal Voice and local network access can be turned off at any time in iOS Settings.</li>
+<li>Starred lines, glossary terms and character settings can be deleted in the app; deleting the app removes all of its data from the phone.</li>
+<li>Experimental features can be turned off and keys removed in the app's Settings. Data already sent to a service is handled by that service; you can use the rights it offers (for example access or deletion) under its policy.</li>
+<li>Because we do not hold your personal data, there is nothing for us to export or delete. If you have a question or request, contact us and we will help.</li>
+</ul>
+
+<h2 id="en-children">8. Children</h2>
+<p>The app does not knowingly collect personal data from anyone, including children. The experimental features that require an API key are intended for adults.</p>
+
+<h2 id="en-changes">9. Changes to this policy</h2>
+<p>If the app starts handling data differently, we will update this page and its effective date before the change reaches the app.</p>
+
+<h2 id="en-contact">10. Contact</h2>
+<p>Support and privacy questions: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
+</section>
+
+<section class="lang-section" id="tr" lang="tr">
+<header>
+<a class="lang" href="#en">English ↑</a>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">iPhone için SubPlay Live · Yürürlük tarihi: 3 Aralık 2026</p>
+</header>
+
+<div class="summary">
+<strong>Kısaca</strong>
+<ul>
+<li>Kamera ve ekran görüntüleri iPhone'unda işlenir, cihazdan çıkmaz.</li>
+<li>Çeviri ve seslendirme varsayılan olarak cihazında yapılır.</li>
+<li>Hesap, analitik, reklam ve takip yok. Metinlerin bize ulaşmaz.</li>
+<li>İsteğe bağlı deneysel özellikler, yalnız sen onay verirsen, metni senin seçtiğin servise kendi anahtarınla gönderir.</li>
+</ul>
+</div>
+
+<nav aria-label="İçindekiler"><strong>İçindekiler</strong>
+<ol>
+<li><a href="#tr-who">Biz kimiz</a></li>
+<li><a href="#tr-device">Cihazında işlenen veriler</a></li>
+<li><a href="#tr-stored">Cihazında saklanan veriler</a></li>
+<li><a href="#tr-network">Yerel ağ (TV'de Göster)</a></li>
+<li><a href="#tr-experimental">İsteğe bağlı deneysel özellikler</a></li>
+<li><a href="#tr-notcollect">Toplamadığımız veriler</a></li>
+<li><a href="#tr-rights">Seçimlerin ve hakların</a></li>
+<li><a href="#tr-children">Çocuklar</a></li>
+<li><a href="#tr-changes">Bu politikadaki değişiklikler</a></li>
+<li><a href="#tr-contact">İletişim</a></li>
+</ol>
+</nav>
+
+<h2 id="tr-who">1. Biz kimiz</h2>
+<p>SubPlay Live, ekrandaki yazıları (örneğin oyun veya video altyazılarını) okuyan, çeviren ve sesli okuyan bir iPhone uygulamasıdır. Bu politika, uygulamanın hangi verileri işlediğini, bu verilerin nereye gittiğini ve elindeki seçenekleri açıklar. Sorularını 10. bölümdeki adrese iletebilirsin.</p>
+
+<h2 id="tr-device">2. Cihazında işlenen veriler</h2>
+<ul>
+<li><strong>Kamera.</strong> Kareler iPhone'unda, Apple'ın cihaz içi metin tanımasıyla bellekte işlenir. Kaydedilmez, saklanmaz, yüklenmez.</li>
+<li><strong>Ekran yayını (isteğe bağlı).</strong> SubPlay Live'a ekran yayını başlatırsan (örneğin bu iPhone'daki bir oyun akışı uygulamasının altyazılarını okumak için), kareler aynı cihaz içi metin tanımayla bellekte okunur. Uygulamaya yalnızca tanınan metin ulaşır. Kareler kaydedilmez, saklanmaz, yüklenmez. Yayını istediğin an kırmızı durum göstergesinden ya da Denetim Merkezi'nden durdurabilirsin.</li>
+<li><strong>Çeviri.</strong> Varsayılan olarak cihazında, Apple Translation ile yapılır. Dil paketlerini iOS, Apple'dan indirir.</li>
+<li><strong>Seslendirme.</strong> Varsayılan olarak iOS'un kendi sesleriyle yapılır.</li>
+<li><strong>Personal Voice.</strong> İzin verirsen iOS, çevirileri Personal Voice sesinle okutur. Ses yalnızca cihazda kullanılır.</li>
+</ul>
+
+<h2 id="tr-stored">3. Cihazında saklanan veriler</h2>
+<ul>
+<li>Okunan ve çevrilen satırlar cihazındaki oturum geçmişinde tutulur, uygulama kapanınca silinir.</li>
+<li>Yıldızladığın satırlar, sözlük terimlerin, oyun adları ve karakter ayarları sen silene kadar bu cihazda kalır. Diğer uygulama verileri gibi cihaz yedeğine dahildir; bize asla gönderilmez.</li>
+<li>Deneysel özellikler için girdiğin API anahtarları yalnızca bu iPhone'un anahtar zincirinde saklanır.</li>
+</ul>
+
+<h2 id="tr-network">4. Yerel ağ (TV'de Göster)</h2>
+<p>TV'de Göster ekranı açık ve uygulama önde olduğu sürece telefon, ev Wi-Fi'ında küçük bir web sayfası sunar. Aynı ağda eşleştirme kodunu giren (ya da QR kodu okutan) tarayıcı, çevrilen satırları yerel ağ üzerinden alır. İnternete hiçbir şey gönderilmez.</p>
+
+<h2 id="tr-experimental">5. İsteğe bağlı deneysel özellikler</h2>
+<p>Bu özellikler yalnızca TestFlight test sürümlerinde vardır ve varsayılan olarak kapalıdır. Her biri ancak sen açıp o servis için <em>kendi</em> API anahtarını girer ve onay ekranını kabul edersen çalışır. Kamera görüntüsü asla gönderilmez. Seçtiğin servis veriyi kendi şartlarına göre işler; bazıları (örneğin ücretsiz katmanlar) hizmetlerini geliştirmek için kullanabilir.</p>
+<table>
+<thead><tr><th>Özellik</th><th>Gönderilen</th><th>Alıcı (senin seçimin)</th></tr></thead>
+<tbody>
+<tr><td>AI çeviri</td><td>Okunan satır; çeviri bağlama uysun diye girdiğin oyun adı, sözlük terimlerin, önceki 3 satır ve konuşanın adıyla birlikte. Dublaj açıksa her yeni karakterin adı ve oyun adı, karakterin cinsiyet ve yaşını tahmin etmek için bir kez daha gönderilir.</td><td>NVIDIA, Google Gemini, Groq, DeepL, Google Cloud Translation veya Microsoft Translator</td></tr>
+<tr><td>Bulut sesleri ve dublaj</td><td>Her satırın çevrilmiş metni, kısa bir okuma tarzıyla (örneğin "kızgın, fısıltı").</td><td>NVIDIA, Google Cloud TTS, Microsoft Azure Speech, ElevenLabs veya Google Gemini</td></tr>
+<tr><td>Benim sesim</td><td>Yalnızca sen oluşturduğunda: <em>kendi</em> sesinden iki kısa kayıt (10–30 saniyelik doğal konuşma ve sesli onay cümlesi), sesinin sentetik bir kopyasını oluşturmak için anahtarınla gönderilir. Kayıtlar gönderildikten hemen sonra telefondan silinir. Google bu sesi kendi Google projende son kullanımından bir yıl sonrasına kadar saklar; uygulamadan istediğin an silebilirsin. Yalnızca kendi sesin kullanılabilir.</td><td>Google Gemini (ücretli proje)</td></tr>
+</tbody>
+</table>
+<p>Bu servislerin gizlilik politikaları: <a href="https://www.nvidia.com/en-us/about-nvidia/privacy-policy/">NVIDIA</a> · <a href="https://policies.google.com/privacy">Google</a> · <a href="https://groq.com/privacy-policy/">Groq</a> · <a href="https://www.deepl.com/privacy">DeepL</a> · <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a> · <a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a></p>
+
+<h2 id="tr-notcollect">6. Toplamadığımız veriler</h2>
+<p>Kişisel veri toplamıyoruz; hesap istemiyoruz; analitik veya reklam SDK'sı kullanmıyoruz; seni uygulamalar ve web siteleri arasında takip etmiyoruz. Uygulama metinlerini sunucularımıza göndermez.</p>
+
+<h2 id="tr-rights">7. Seçimlerin ve hakların</h2>
+<ul>
+<li>Kamera, Personal Voice ve yerel ağ erişimini iOS Ayarlar'dan istediğin an kapatabilirsin.</li>
+<li>Yıldızlı satırları, sözlük terimlerini ve karakter ayarlarını uygulamadan silebilirsin; uygulamayı silmek tüm verilerini telefondan kaldırır.</li>
+<li>Deneysel özellikleri uygulamanın Ayarlar ekranından kapatabilir, anahtarları kaldırabilirsin. Bir servise önceden gönderilmiş veri o servisin sorumluluğundadır; o servisin sunduğu hakları (örneğin erişim veya silme) kendi politikasına göre kullanabilirsin.</li>
+<li>Kişisel verini tutmadığımız için bizim dışa aktaracağımız ya da sileceğimiz bir veri yoktur. Sorun ya da talebin olursa bize yaz, yardımcı olalım.</li>
+</ul>
+
+<h2 id="tr-children">8. Çocuklar</h2>
+<p>Uygulama, çocuklar dahil hiç kimseden bilerek kişisel veri toplamaz. API anahtarı gerektiren deneysel özellikler yetişkinler içindir.</p>
+
+<h2 id="tr-changes">9. Bu politikadaki değişiklikler</h2>
+<p>Uygulama verileri farklı biçimde işlemeye başlarsa, değişiklik uygulamaya gelmeden önce bu sayfayı ve yürürlük tarihini güncelleriz.</p>
+
+<h2 id="tr-contact">10. İletişim</h2>
+<p>Destek ve gizlilik soruları: <a href="mailto:devaikaga@gmail.com">devaikaga@gmail.com</a></p>
+</section>
+
+<footer>© 2026 SubPlay Live</footer>
+</main>
+</body>
+</html>
